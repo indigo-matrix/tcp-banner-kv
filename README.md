@@ -1,0 +1,1 @@
+Reads target host:port lines from a file argument, grabs TCP service banners, and atomically persists key=value pairs via temp file rename.
