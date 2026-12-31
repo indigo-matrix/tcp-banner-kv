@@ -12,3 +12,5 @@ fn main() {
     }
     fs::write("banners.tmp", &out).and_then(|_| fs::rename("banners.tmp", "banners.kv")).unwrap();
 }
+#[allow(dead_code)]
+fn is_flag(s: &str) -> bool { s.starts_with('-') }
